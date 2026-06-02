@@ -1,0 +1,161 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:
+    linear-gradient(
+    135deg,
+    #0f172a);
+
+    padding:20px;
+}
+
+.container{
+
+    width:min(100%,450px);
+
+    background:rgba(255,255,255,0.08);
+
+    backdrop-filter:blur(15px);
+
+    border-radius:25px;
+
+    padding:30px;
+
+    text-align:center;
+
+    color:white;
+
+    
+}
+
+h2{
+
+    margin-bottom:25px;
+}
+
+.captcha-box{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    background:rgba(255,255,255,0.1);
+
+    padding:15px 20px;
+
+    border-radius:15px;
+
+    margin-bottom:20px;
+}
+
+#captcha{
+
+    font-size:1.8rem;
+
+    font-weight:bold;
+
+    letter-spacing:4px;
+
+    color:#38bdf8;
+}
+
+.refresh-btn{
+
+    border:none;
+
+    background:none;
+
+    color:white;
+
+    font-size:1.2rem;
+
+    cursor:pointer;
+}
+
+input{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:15px;
+
+    margin-bottom:20px;
+
+    font-size:1rem;
+}
+
+.verify-btn{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:15px;
+
+    cursor:pointer;
+
+    font-size:1rem;
+
+    color:white;
+
+    background:#2563eb;
+
+    transition:.3s;
+}
+
+.verify-btn:hover{
+
+    background:#1d4ed8;
+}
+
+#message{
+
+    margin-top:20px;
+
+    font-weight:bold;
+
+    min-height:25px;
+}
+
+.success{
+
+    color:#22c55e;
+}
+
+.error{
+
+    color:#ef4444;
+}
+
+.shake{
+
+    animation:shake .3s;
+}
+
+@keyframes shake{
+
+    0%{transform:translateX(0);}
+    25%{transform:translateX(-5px);}
+    50%{transform:translateX(5px);}
+    75%{transform:translateX(-5px);}
+    100%{transform:translateX(0);}
+}

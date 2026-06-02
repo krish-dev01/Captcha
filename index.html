@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Captcha Generator</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h2>Captcha Verification</h2>
+
+    <div class="captcha-box">
+
+        <span id="captcha"></span>
+
+        <button class="refresh-btn"
+        onclick="generateCaptcha()">
+
+            <i class="fa-solid fa-rotate"></i>
+
+        </button>
+
+    </div>
+
+    <input
+    type="text"
+    id="userInput"
+    placeholder="Enter Captcha">
+
+    <button
+    class="verify-btn"
+    onclick="verifyCaptcha()">
+
+        Verify
+
+    </button>
+
+    <p id="message"></p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
